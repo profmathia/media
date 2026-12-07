@@ -128,3 +128,4 @@ Séries 1re primaire (FR, 48 : n°10 et 35 écartées, faute « Complete ») dan
 Série révision CEB (FR, 91 : n°9, 29, 49, 82, 84, 87, 89, 94, 99 écartées, prix à 1 décimale) dans `fiches-ceb/`, ✅ prêtes.
 Série CEB 2027 n°101 à 200 (FR, 90 : n°112, 125, 132, 152, 165, 172, 184, 189, 194, 199 écartées, prix à 1 décimale) ajoutée dans `fiches-ceb/`.
 Série Vlaamse toetsen 2027 (NL) : 6de leerjaar 48 (n°21, 46 écartées) et 4de leerjaar 47 (n°15, 21, 40 écartées), prix à 1 décimale, dans `vlaamse-toetsen/`, ✅ prêtes.
+Vlaamse toetsen n°51 à 100 ajoutées : 6de 47 (n°57, 72, 97 écartées), 4de 43 (n°57, 60, 65, 72, 82, 90, 97 écartées), prix à 1 décimale.
