@@ -6,5 +6,6 @@
  "reseaux": [
   "pinterest",
   "facebook"
- ]
+ ],
+ "a_verifier": "prix avec un seul chiffre après la virgule (1,5 €, 5,3 €) et montants donnés peu réalistes (11 €, 21 €)"
 }
