@@ -125,3 +125,4 @@ Les 48 épingles FR prêtes sont dans `epingles-fr/` (voir epingles.csv). La sé
 
 Supprimées le 7/12 (erreurs) : 20 fiches avec des prix à un seul chiffre après la virgule (ex. 1,5 € au lieu de 1,50 €), la fiche « Je me prépare pour le CEB 2027 » (numérotation) et l’affiche « Préparation CEB 2027 » (angles faux). Elles restent récupérables dans l’historique Git.
 Séries 1re primaire (FR, 48 : n°10 et 35 écartées, faute « Complete ») dans `fiches-1re/` et 1ste leerjaar (NL, 50) dans `werkbladen-1ste/`, ✅ prêtes.
+Série révision CEB (FR, 91 : n°9, 29, 49, 82, 84, 87, 89, 94, 99 écartées, prix à 1 décimale) dans `fiches-ceb/`, ✅ prêtes.
