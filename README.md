@@ -17,8 +17,9 @@ Les adresses publiques sont de la forme : `https://profmathia.github.io/media/po
 ## Fonctionnement
 
 Chaque matin (6 h 33), la tâche planifiée « Publications ProfMathia » programme dans Buffer les publications du jour :
-- Pinterest : 4 épingles FR (07:35, 10:35, 13:35, 16:35) + 4 épingles NL (09:05, 12:05, 15:05, 20:35)
-- Facebook : 1 post FR (18:05) + 1 post NL (19:35)
+- Pinterest : 10 épingles (5 FR + 5 NL)
+- TikTok : 10 images verticales (5 FR + 5 NL)
+- Facebook : 3 posts (FR et NL en alternance)
 
-Visuels : image de la fiche du site ou modèle ProfMathia (bande « GRATUIT » en FR, « GRATIS » en NL).
-Les liens portent un suivi `utm_source=pinterest` / `utm_source=facebook` pour mesurer les visites.
+Visuels : `modele/creer_visuels.py` produit pour chaque page une image Facebook (1080×1080), une épingle (1000×1500) et une image TikTok (1080×1920, dans les zones sûres de TikTok). Bande « GRATUIT » en FR, « GRATIS » en NL.
+Les liens portent un suivi `utm_source=pinterest` / `facebook` / `tiktok` pour mesurer les visites.

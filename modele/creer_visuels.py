@@ -1,8 +1,8 @@
-"""Modèle ProfMathia : crée le visuel Facebook (1080x1080) et l'épingle Pinterest (1000x1500)
+"""Modèle ProfMathia : crée le visuel Facebook (1080x1080), l'épingle Pinterest (1000x1500) et l'image TikTok (1080x1920)
 d'une fiche, à partir d'un fichier JSON.
 
 Usage :  python3 modele/creer_visuels.py posts/2026-12-14/3e-tables.json
-Sortie : posts/2026-12-14/3e-tables-facebook.png et 3e-tables-pinterest.png
+Sortie : posts/2026-12-14/3e-tables-facebook.png, -pinterest.png et -tiktok.png
 
 Champs du JSON :
   niveau            "3e PRIMAIRE"
@@ -212,6 +212,37 @@ def pinterest(p, sortie):
     img.convert("RGB").save(sortie, optimize=True)
 
 
+def tiktok(p, sortie):
+    """Image verticale 1080x1920 pour TikTok. Zones sûres : rien d'important dans les 250 px du haut,
+    les 420 px du bas ni les 150 px de droite (boutons et texte de TikTok)."""
+    gratuit = "GRATIS" if p.get("langue") == "nl" else "GRATUIT"
+    W, H = 1080, 1920
+    img = Image.new("RGBA", (W, H), FOND + (255,))
+    d = ImageDraw.Draw(img)
+    d.text((80, 270), p["niveau"].upper(), font=police("Inter-Bold.otf", 48), fill=ORANGE)
+    fnt, lignes = titre_ajuste(d, p["titre_pinterest"], "InterDisplay-Bold.otf", 104, 680, 3)
+    y = 335
+    for l in lignes:
+        d.text((80, y), l, font=fnt, fill=BLEU)
+        y += int(fnt.size * 1.1)
+    if p.get("sous_titre"):
+        fs = police("Inter-Medium.otf", 38)
+        d.text((80, y + 15), couper(d, p["sous_titre"], fs, 820)[0], font=fs, fill=TEXTE)
+        y += 75
+    haut_dispo = 1215 - (y + 40)
+    h_carte = max(min(haut_dispo, 640), 460)
+    coller_avec_ombre(img, carte(p["apercu"], 700, h_carte, 1.0), 110, y + 40 + (haut_dispo - h_carte) / 2, -4)
+    medaillon_logo(img, 190, 830, 330)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1250, W, 1480], fill=BLEU)
+    fg = police("InterDisplay-Bold.otf", 92)
+    w = d.textlength(gratuit, font=fg)
+    d.rounded_rectangle([(930 - w) / 2 - 40, 1270, (930 + w) / 2 + 40, 1380], 28, fill=JAUNE)
+    d.text((465, 1325), gratuit, font=fg, fill=BLEU, anchor="mm")
+    d.text((465, 1435), "profmathia.be", font=police("InterDisplay-Bold.otf", 66), fill="white", anchor="mm")
+    img.convert("RGB").save(sortie, optimize=True)
+
+
 if __name__ == "__main__":
     for chemin in sys.argv[1:]:
         with open(chemin, encoding="utf-8") as f:
@@ -219,4 +250,5 @@ if __name__ == "__main__":
         base = os.path.splitext(chemin)[0]
         facebook(p, base + "-facebook.png")
         pinterest(p, base + "-pinterest.png")
-        print("OK :", base + "-facebook.png", base + "-pinterest.png")
+        tiktok(p, base + "-tiktok.png")
+        print("OK :", base + "-facebook.png", base + "-pinterest.png", base + "-tiktok.png")
