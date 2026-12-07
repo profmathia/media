@@ -1,0 +1,11 @@
+{
+ "type": "video",
+ "format": "horizontal 16:9",
+ "langue": "fr",
+ "page": "https://profmathia.be/",
+ "sujet": "Une enseignante présente profmathia.be",
+ "reseaux": [
+  "facebook"
+ ],
+ "remarque": "format horizontal : pas pour TikTok"
+}
