@@ -66,11 +66,9 @@ Statuts : ✅ prêt · ⚠️ à vérifier · ⏳ en attente d'une info · ⛔ n
 | ✅ prêt | defi-ceb-chocolat.png | fr | pinterest, facebook | Défi du jour CEB 6e : tablette de 24 carrés, Léa mange le tiers, Tom le quart du reste ; réponse en commentaire |  |
 | ✅ prêt | defi-piege-priorites.png | fr | tiktok, pinterest, facebook | Défi piège : 2 + 3 × 4 = ? (priorités des opérations) — réponse en commentaire, ne pas donner la solution |  |
 | ✅ prêt | defi-troisieme-angle.png | fr | pinterest, facebook | Défi 6e : deux angles d’un triangle mesurent 40° et 65°, trouver le troisième (solution non affichée) |  |
-| ⛔ bloqué | fiche-ceb-2027-6e.png | fr | - | Fiche 6e primaire : je me prépare pour le CEB 2027 | NE PAS PUBLIER tel quel : numérotation en double, soustractions dans la colonne des additions |
 | ✅ prêt | grote-getallen-lezen.png | nl | pinterest, facebook | Memo 6de leerjaar: grote getallen lezen per klasse van 3 |  |
 | ✅ prêt | lire-les-grands-nombres.png | fr | pinterest, facebook | Mémo 6e primaire : lire les grands nombres par classes de 3 |  |
 | ✅ prêt | nombres-et-regularites-6e-fiche-1.png | fr | pinterest, facebook | Fiche 6e primaire n°1 : nombres et régularités (valeur des chiffres, comparer, encadrer, suites, décomposer) |  |
-| ⚠️ à vérifier | preparation-ceb-2027.jpg | fr | pinterest, facebook | Préparation CEB 2027 : exercices et corrigés gratuits | à vérifier : les angles des triangles dessinés sont faux (100°+100°, 120°+55°+56°) |
 | ✅ prêt | profmathia-100-gratuit.jpg | fr | pinterest, facebook | Exercices + corrigés expliqués, 1re à 6e primaire, 100 % gratuit |  |
 | ✅ prêt | profmathia-breuken-6de.png | nl | pinterest, facebook | Oefenblad breuken 6de leerjaar: vereenvoudigen, optellen, vermenigvuldigen, breuk van een hoeveelheid |  |
 | ✅ prêt | profmathia-ceb-fiche-11.png | fr | pinterest, facebook | Fiche CEB n°11 : calcul écrit et priorités (6 exercices), corrigés gratuits |  |
@@ -123,4 +121,6 @@ Statuts : ✅ prêt · ⚠️ à vérifier · ⏳ en attente d'une info · ⛔ n
 | 👤 profil | miniature-les-maths-enfin-faciles.jpg | - | - | Miniature 16:9 « Les maths enfin faciles » | le badge « 16:9 » est imprimé dans l'image en bas à droite |
 | 👤 profil | photo-enseignante.jpg | - | - | Photo de profil possible | pour l'en-tête du compte, pas une publication |
 
-Les 48 épingles FR prêtes sont dans `epingles-fr/` (voir epingles.csv). La série de 100 fiches 6e (n°3 à 100, ✅ prêtes, Pinterest + Facebook) est dans `fiches-6e/` ; n°1, 2 et 26 sont dans `images/`. La même série en néerlandais (werkbladen 1 à 100, 6de leerjaar, ✅ prêtes) est dans `werkbladen-6de/`. Séries 5e primaire (FR, 50) dans `fiches-5e/` et 5de leerjaar (NL, 50) dans `werkbladen-5de/`, ✅ prêtes. Séries 4e primaire (FR, 50) dans `fiches-4e/` et 4de leerjaar (NL, 50) dans `werkbladen-4de/`, ✅ prêtes. Séries 3e primaire (FR, 50) dans `fiches-3e/` et 3de leerjaar (NL, 50) dans `werkbladen-3de/` (n°11 et 36 ⚠️ prix à 1 décimale).
+Les 48 épingles FR prêtes sont dans `epingles-fr/` (voir epingles.csv). La série de 100 fiches 6e (n°3 à 100, ✅ prêtes, Pinterest + Facebook) est dans `fiches-6e/` ; n°1, 2 et 26 sont dans `images/`. La même série en néerlandais (werkbladen 1 à 100, 6de leerjaar, ✅ prêtes) est dans `werkbladen-6de/`. Séries 5e primaire (FR, 50) dans `fiches-5e/` et 5de leerjaar (NL, 50) dans `werkbladen-5de/`, ✅ prêtes. Séries 4e primaire (FR, 50) dans `fiches-4e/` et 4de leerjaar (NL, 50) dans `werkbladen-4de/`, ✅ prêtes. Séries 3e primaire (FR, 50) dans `fiches-3e/` et 3de leerjaar (NL, 50) dans `werkbladen-3de/` .
+
+Supprimées le 7/12 (erreurs) : 20 fiches avec des prix à un seul chiffre après la virgule (ex. 1,5 € au lieu de 1,50 €), la fiche « Je me prépare pour le CEB 2027 » (numérotation) et l’affiche « Préparation CEB 2027 » (angles faux). Elles restent récupérables dans l’historique Git.
