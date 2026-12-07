@@ -1,0 +1,12 @@
+{
+ "type": "video",
+ "format": "vertical 1080x1920",
+ "langue": "fr",
+ "page": "https://profmathia.be/3e-primaire.html",
+ "sujet": "Pour les parents : maths 3e primaire, fiches gratuites",
+ "reseaux": [
+  "tiktok",
+  "facebook (reel)"
+ ],
+ "a_verifier": "sujet déduit du nom du fichier"
+}
