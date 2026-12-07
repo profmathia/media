@@ -3,6 +3,27 @@
     "page": "https://profmathia.be/3e-primaire-les-tables-de-multiplication.html",
     "date": "2026-12-07",
     "type": "image-du-site",
-    "reseaux": ["facebook", "pinterest"]
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/2e-primaire-calcul-mental-9-et-9.html",
+    "date": "2026-12-09",
+    "type": "image-du-site",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/1re-primaire-additions-simples.html",
+    "date": "2026-12-11",
+    "type": "image-du-site",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
   }
 ]
