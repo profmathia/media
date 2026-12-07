@@ -1,0 +1,12 @@
+{
+ "type": "video",
+ "format": "vertical",
+ "langue": "fr",
+ "page": "https://profmathia.be/6e-primaire.html",
+ "sujet": "Le hibou propose un exercice de 6e primaire",
+ "reseaux": [
+  "tiktok",
+  "facebook (reel)"
+ ],
+ "a_verifier": "sujet déduit du nom du fichier"
+}
