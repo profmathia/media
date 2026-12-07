@@ -16,7 +16,9 @@ Les adresses publiques sont de la forme : `https://profmathia.github.io/media/po
 
 ## Fonctionnement
 
-Chaque lundi, la tâche planifiée « Publications ProfMathia » :
-1. choisit 5 pages de profmathia.be pas encore publiées ;
-2. alterne les langues et les visuels : lundi FR (image du site), mardi NL (modèle), mercredi FR (modèle), jeudi NL (image du site ou modèle), vendredi FR (image du site). En NL, la bande affiche « GRATIS » ;
-3. pousse les images ici, puis programme dans Buffer une publication par jour (lundi → vendredi) sur Facebook et Pinterest.
+Chaque matin (6 h 33), la tâche planifiée « Publications ProfMathia » programme dans Buffer les publications du jour :
+- Pinterest : 4 épingles FR (07:35, 10:35, 13:35, 16:35) + 4 épingles NL (09:05, 12:05, 15:05, 20:35)
+- Facebook : 1 post FR (18:05) + 1 post NL (19:35)
+
+Visuels : image de la fiche du site ou modèle ProfMathia (bande « GRATUIT » en FR, « GRATIS » en NL).
+Les liens portent un suivi `utm_source=pinterest` / `utm_source=facebook` pour mesurer les visites.
