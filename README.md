@@ -24,7 +24,10 @@ Chaque matin (6 h 33), la tâche planifiée « Publications ProfMathia » progra
 Visuels : `modele/creer_visuels.py` produit pour chaque page une image Facebook (1080×1080), une épingle (1000×1500) et une image TikTok (1080×1920, dans les zones sûres de TikTok). Bande « GRATUIT » en FR, « GRATIS » en NL.
 Les liens portent un suivi `utm_source=pinterest` / `facebook` / `tiktok` pour mesurer les visites.
 
-## Règle : visuels lisibles
+## Règle : visuels = uniquement medias-utilisateur/ (depuis le 7/12)
+Toutes les publications utilisent seulement les médias de `medias-utilisateur/` (fiches, werkbladen, images, vidéos). Plus d'images de profmathia.be, plus de visuels créés au modèle.
+
+## Ancienne règle : visuels lisibles
 Ne jamais publier directement une image de profmathia.be/images/ (560×792, trop petite et illisible sur mobile).
 Toujours créer le visuel au modèle maison (`modele/creer_visuels.py`, aperçu dessiné en gros caractères)
 ou utiliser un média de `medias-utilisateur/` en haute résolution.
