@@ -18,5 +18,5 @@ Les adresses publiques sont de la forme : `https://profmathia.github.io/media/po
 
 Chaque lundi, la tâche planifiée « Publications ProfMathia » :
 1. choisit 5 pages de profmathia.be pas encore publiées ;
-2. alterne : un jour l'image de la fiche telle qu'elle est sur le site, le jour suivant un visuel au modèle ProfMathia ;
+2. alterne les langues et les visuels : lundi FR (image du site), mardi NL (modèle), mercredi FR (modèle), jeudi NL (image du site ou modèle), vendredi FR (image du site). En NL, la bande affiche « GRATIS » ;
 3. pousse les images ici, puis programme dans Buffer une publication par jour (lundi → vendredi) sur Facebook et Pinterest.

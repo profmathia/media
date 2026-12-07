@@ -10,6 +10,7 @@ Champs du JSON :
   titre_pinterest   "Tables de multiplication"    (mots-clés, 2-3 lignes max)
   sous_titre        "Leçon · exercices · corrigé · jeu · DYS"
   atouts            ["Leçon claire", "Exercices en 3 niveaux", ...]   (3 à 5)
+  langue            "fr" (défaut) ou "nl" → la bande affiche « GRATUIT » ou « GRATIS »
   apercu            soit {"image": "fiches/3e-primaire-les-tables.jpg"}  (vraie image de fiche)
                     soit {"entete": "Tables × 2 · 3 · 4 · 5",
                           "lignes": ["3 × 4 = ___", ...], "consigne": "Colorie ..."}
@@ -147,6 +148,7 @@ def medaillon_logo(img, taille, cx, cy):
 
 
 def facebook(p, sortie):
+    gratuit = "GRATIS" if p.get("langue") == "nl" else "GRATUIT"
     W = H = 1080
     img = Image.new("RGBA", (W, H), FOND + (255,))
     d = ImageDraw.Draw(img)
@@ -168,14 +170,15 @@ def facebook(p, sortie):
     d = ImageDraw.Draw(img)
     d.rectangle([0, 860, W, H], fill=BLEU)
     fg = police("InterDisplay-Bold.otf", 78)
-    w = d.textlength("GRATUIT", font=fg)
+    w = d.textlength(gratuit, font=fg)
     d.rounded_rectangle([50, 888, 50 + w + 60, 1052], 30, fill=JAUNE)
-    d.text((80, 970), "GRATUIT", font=fg, fill=BLEU, anchor="lm")
+    d.text((80, 970), gratuit, font=fg, fill=BLEU, anchor="lm")
     d.text((W - 50, 970), "profmathia.be", font=police("InterDisplay-Bold.otf", 72), fill="white", anchor="rm")
     img.convert("RGB").save(sortie, optimize=True)
 
 
 def pinterest(p, sortie):
+    gratuit = "GRATIS" if p.get("langue") == "nl" else "GRATUIT"
     W, H = 1000, 1500
     img = Image.new("RGBA", (W, H), FOND + (255,))
     d = ImageDraw.Draw(img)
@@ -202,9 +205,9 @@ def pinterest(p, sortie):
     d = ImageDraw.Draw(img)
     d.rectangle([0, 1260, W, H], fill=BLEU)
     fg = police("InterDisplay-Bold.otf", 92)
-    w = d.textlength("GRATUIT", font=fg)
+    w = d.textlength(gratuit, font=fg)
     d.rounded_rectangle([(W - w) / 2 - 40, 1285, (W + w) / 2 + 40, 1395], 28, fill=JAUNE)
-    d.text((W / 2, 1340), "GRATUIT", font=fg, fill=BLEU, anchor="mm")
+    d.text((W / 2, 1340), gratuit, font=fg, fill=BLEU, anchor="mm")
     d.text((W / 2, 1450), "profmathia.be", font=police("InterDisplay-Bold.otf", 70), fill="white", anchor="mm")
     img.convert("RGB").save(sortie, optimize=True)
 
