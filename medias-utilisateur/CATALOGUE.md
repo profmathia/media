@@ -123,4 +123,4 @@ Statuts : ✅ prêt · ⚠️ à vérifier · ⏳ en attente d'une info · ⛔ n
 | 👤 profil | miniature-les-maths-enfin-faciles.jpg | - | - | Miniature 16:9 « Les maths enfin faciles » | le badge « 16:9 » est imprimé dans l'image en bas à droite |
 | 👤 profil | photo-enseignante.jpg | - | - | Photo de profil possible | pour l'en-tête du compte, pas une publication |
 
-Les 48 épingles FR prêtes sont dans `epingles-fr/` (voir epingles.csv). La série de 100 fiches 6e (n°3 à 100, ✅ prêtes, Pinterest + Facebook) est dans `fiches-6e/` ; n°1, 2 et 26 sont dans `images/`. La même série en néerlandais (werkbladen 1 à 100, 6de leerjaar, ✅ prêtes) est dans `werkbladen-6de/`.
+Les 48 épingles FR prêtes sont dans `epingles-fr/` (voir epingles.csv). La série de 100 fiches 6e (n°3 à 100, ✅ prêtes, Pinterest + Facebook) est dans `fiches-6e/` ; n°1, 2 et 26 sont dans `images/`. La même série en néerlandais (werkbladen 1 à 100, 6de leerjaar, ✅ prêtes) est dans `werkbladen-6de/`. Séries 5e primaire (FR, 50) dans `fiches-5e/` et 5de leerjaar (NL, 50) dans `werkbladen-5de/`, ✅ prêtes.
