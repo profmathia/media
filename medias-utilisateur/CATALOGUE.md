@@ -32,12 +32,12 @@ Statuts : ✅ prêt · ⚠️ à vérifier · ⏳ en attente d'une info · ⛔ n
 | ⚠️ à vérifier | profmathia-pub-cahier-6e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : cahier de maths 6e primaire gratuit | sujet déduit du nom du fichier |
 | ✅ prêt | profmathia-pub-maths-nl.mp4 | nl | tiktok, facebook (reel) | Oefeningen + verbeteringen gratis, 1ste tot 6de leerjaar | au milieu, une affiche en français (Préparation CEB) apparaît |
 | ✅ prêt | profmathia-pub-maths-v2.mp4 | fr | tiktok, facebook (reel) | Exercices + corrigés gratuits, 1re à 6e primaire, préparation CEB |  |
-| ⚠️ à vérifier | profmathia-pub-ouders-2de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 2de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
+| ✅ prêt | profmathia-pub-ouders-2de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging « Helft van 32 = ? » met aftelklok, gratis oefenbladen 2de leerjaar met uitgelegde oplossingen |  |
 | ⚠️ à vérifier | profmathia-pub-ouders-3de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 3de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
-| ⚠️ à vérifier | profmathia-pub-ouders-4de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 4de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
+| ✅ prêt | profmathia-pub-ouders-4de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging 16 × 9 = 144, gratis oefenbladen 4de leerjaar met uitgelegde oplossingen |  |
 | ⚠️ à vérifier | profmathia-pub-ouders-5de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 5de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
-| ⚠️ à vérifier | profmathia-pub-ouders-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 6de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
-| ⚠️ à vérifier | profmathia-pub-ouders-cahier-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: oefenbundel wiskunde 6de leerjaar, gratis | sujet déduit du nom du fichier |
+| ✅ prêt | profmathia-pub-ouders-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging 25 % van 320 € = 80 €, gratis oefenbladen 6de leerjaar met uitgelegde oplossingen |  |
+| ✅ prêt | profmathia-pub-ouders-cahier-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging « 18 : 0,25 = ? » met aftelklok, gratis oefenbladen 6de leerjaar (breuken en procenten, bewerkingen en vraagstukken) |  |
 | ⚠️ à vérifier | profmathia-pub-parents-2e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 2e primaire, fiches gratuites | sujet déduit du nom du fichier |
 | ⚠️ à vérifier | profmathia-pub-parents-3e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 3e primaire, fiches gratuites | sujet déduit du nom du fichier |
 | ⚠️ à vérifier | profmathia-pub-parents-4e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 4e primaire, fiches gratuites | sujet déduit du nom du fichier |
