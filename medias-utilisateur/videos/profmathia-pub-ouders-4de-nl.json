@@ -1,12 +1,11 @@
 {
- "type": "video",
- "format": "vertical 1080x1920",
- "langue": "nl",
- "page": "https://profmathia.be/nl/4e-leerjaar.html",
- "sujet": "Voor ouders: wiskunde 4de leerjaar, gratis werkbladen",
- "reseaux": [
-  "tiktok",
-  "facebook (reel)"
- ],
- "a_verifier": "sujet déduit du nom du fichier"
+  "type": "video",
+  "format": "vertical 1080x1920",
+  "langue": "nl",
+  "page": "https://profmathia.be/nl/4e-leerjaar.html",
+  "sujet": "Voor ouders: mini-uitdaging 16 × 9 = 144, gratis oefenbladen 4de leerjaar met uitgelegde oplossingen",
+  "reseaux": [
+    "tiktok",
+    "facebook (reel)"
+  ]
 }

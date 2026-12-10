@@ -1,12 +1,11 @@
 {
- "type": "video",
- "format": "vertical 1080x1920",
- "langue": "nl",
- "page": "https://profmathia.be/nl/2e-leerjaar.html",
- "sujet": "Voor ouders: wiskunde 2de leerjaar, gratis werkbladen",
- "reseaux": [
-  "tiktok",
-  "facebook (reel)"
- ],
- "a_verifier": "sujet déduit du nom du fichier"
+  "type": "video",
+  "format": "vertical 1080x1920",
+  "langue": "nl",
+  "page": "https://profmathia.be/nl/2e-leerjaar.html",
+  "sujet": "Voor ouders: mini-uitdaging « Helft van 32 = ? » met aftelklok, gratis oefenbladen 2de leerjaar met uitgelegde oplossingen",
+  "reseaux": [
+    "tiktok",
+    "facebook (reel)"
+  ]
 }

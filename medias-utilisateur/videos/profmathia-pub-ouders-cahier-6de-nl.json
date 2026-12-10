@@ -1,12 +1,11 @@
 {
- "type": "video",
- "format": "vertical 1080x1920",
- "langue": "nl",
- "page": "https://profmathia.be/nl/6e-leerjaar.html",
- "sujet": "Voor ouders: oefenbundel wiskunde 6de leerjaar, gratis",
- "reseaux": [
-  "tiktok",
-  "facebook (reel)"
- ],
- "a_verifier": "sujet déduit du nom du fichier"
+  "type": "video",
+  "format": "vertical 1080x1920",
+  "langue": "nl",
+  "page": "https://profmathia.be/nl/6e-leerjaar.html",
+  "sujet": "Voor ouders: mini-uitdaging « 18 : 0,25 = ? » met aftelklok, gratis oefenbladen 6de leerjaar (breuken en procenten, bewerkingen en vraagstukken)",
+  "reseaux": [
+    "tiktok",
+    "facebook (reel)"
+  ]
 }
