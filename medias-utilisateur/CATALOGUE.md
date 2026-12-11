@@ -38,9 +38,9 @@ Statuts : ✅ prêt · ⚠️ à vérifier · ⏳ en attente d'une info · ⛔ n
 | ⚠️ à vérifier | profmathia-pub-ouders-5de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: wiskunde 5de leerjaar, gratis werkbladen | sujet déduit du nom du fichier |
 | ✅ prêt | profmathia-pub-ouders-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging 25 % van 320 € = 80 €, gratis oefenbladen 6de leerjaar met uitgelegde oplossingen |  |
 | ✅ prêt | profmathia-pub-ouders-cahier-6de-nl.mp4 | nl | tiktok, facebook (reel) | Voor ouders: mini-uitdaging « 18 : 0,25 = ? » met aftelklok, gratis oefenbladen 6de leerjaar (breuken en procenten, bewerkingen en vraagstukken) |  |
-| ⚠️ à vérifier | profmathia-pub-parents-2e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 2e primaire, fiches gratuites | sujet déduit du nom du fichier |
+| ✅ prêt | profmathia-pub-parents-2e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : 2e primaire, premiers calculs ; mini-défi « Moitié de 32 = ? » |  |
 | ⚠️ à vérifier | profmathia-pub-parents-3e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 3e primaire, fiches gratuites | sujet déduit du nom du fichier |
-| ⚠️ à vérifier | profmathia-pub-parents-4e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 4e primaire, fiches gratuites | sujet déduit du nom du fichier |
+| ✅ prêt | profmathia-pub-parents-4e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : les tables de multiplication ; mini-défi 16 × 9 = 144 |  |
 | ⚠️ à vérifier | profmathia-pub-parents-5e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 5e primaire, fiches gratuites | sujet déduit du nom du fichier |
 | ⚠️ à vérifier | profmathia-pub-parents-6e-fr.mp4 | fr | tiktok, facebook (reel) | Pour les parents : maths 6e primaire, fiches gratuites | sujet déduit du nom du fichier |
 | ✅ prêt | profmathia-tiktok-6e-primaire-10s.mp4 | fr | tiktok, facebook (reel) | 10 exercices de 6e primaire (décimaux, calcul mental, géométrie) : mets sur pause et résous |  |
