@@ -31,3 +31,9 @@ Toutes les publications utilisent seulement les médias de `medias-utilisateur/`
 Ne jamais publier directement une image de profmathia.be/images/ (560×792, trop petite et illisible sur mobile).
 Toujours créer le visuel au modèle maison (`modele/creer_visuels.py`, aperçu dessiné en gros caractères)
 ou utiliser un média de `medias-utilisateur/` en haute résolution.
+
+## Règle : images Facebook au format 4:5 (depuis le 12/12)
+Sur téléphone, Facebook coupe le haut des images verticales (le « profmathia.be » disparaît).
+Pour Facebook, toujours passer l'image par `python3 modele/format_facebook.py <image>` :
+elle est posée entière sur un fond crème 1080 × 1350 (4:5) dans `posts/facebook/`, et c'est ce fichier qu'on publie.
+Pinterest et TikTok gardent l'image d'origine.
