@@ -1,1090 +1,1360 @@
 [
- {
-  "page": "https://profmathia.be/3e-primaire-les-tables-de-multiplication.html",
-  "date": "2026-12-07",
-  "type": "image-du-site",
-  "reseaux": [
-   "facebook",
-   "pinterest"
-  ]
- },
- {
-  "page": "https://profmathia.be/4e-primaire-les-fractions-simples.html",
-  "date": "2026-12-08",
-  "type": "modele",
-  "reseaux": [
-   "facebook",
-   "pinterest"
-  ]
- },
- {
-  "page": "https://profmathia.be/2e-primaire-calcul-mental-9-et-9.html",
-  "date": "2026-12-09",
-  "type": "image-du-site",
-  "reseaux": [
-   "facebook",
-   "pinterest"
-  ]
- },
- {
-  "page": "https://profmathia.be/2e-primaire-mesurer-en-cm-et-en-m.html",
-  "date": "2026-12-10",
-  "type": "modele",
-  "reseaux": [
-   "facebook",
-   "pinterest"
-  ]
- },
- {
-  "page": "https://profmathia.be/1re-primaire-additions-simples.html",
-  "date": "2026-12-11",
-  "type": "image-du-site",
-  "reseaux": [
-   "facebook",
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-psy-parents-fr.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-psy-ouders-nl.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-enigme-6e-fr.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-wiskunde-01-nl.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-classe-maths-10s.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-kind-05-nl.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "tiktok"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-maths-v2.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/profmathia-nl-presentatie.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/defi-6e-fractions.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/truc-vermenigvuldigen-met-9-vingers.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/tableau-1re-6e-primaire.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-jade-01-nl.mp4",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "facebook"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/profmathia-fractions-6e.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/profmathia-breuken-6de.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/profmathia-multiplication-6e-fiche-01.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/grote-getallen-lezen.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/images/profmathia-grandeurs-6e-fiche-01.png",
-  "date": "2026-12-07",
-  "type": "media-utilisateur",
-  "reseaux": [
-   "pinterest"
-  ]
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-043-strategies-de-calcul-mental-iii.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-08",
-  "heure": "07:35",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-005-getalbegrip-veelvouden-en-patronen.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "08:35",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/fiches-1re/fiche-1re-014-partager-en-deux-parts-egales.png",
-  "page": "https://profmathia.be/1re-primaire.html",
-  "date": "2026-12-08",
-  "heure": "09:35",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-043-gemiddelde-berekenen.png",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "10:35",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/fiches-3e/fiche-3e-006-petites-tables-de-multiplication.png",
-  "page": "https://profmathia.be/3e-primaire.html",
-  "date": "2026-12-08",
-  "heure": "11:35",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-025-een-eenvoudig-staafdiagram-lezen.png",
-  "page": "https://profmathia.be/nl/2e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "13:05",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "reseaux": [
-   "pinterest"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-052-heures-horaires-et-durees-iii.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-08",
-  "heure": "07:45",
-  "langue": "fr",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-011-metend-rekenen-lengte-en-afstand.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "08:45",
-  "langue": "nl",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/images/defi-4e-7-fois-x-56.png",
-  "page": "https://profmathia.be/article-astuces-tables-7-8-9.html",
-  "date": "2026-12-08",
-  "heure": "10:45",
-  "langue": "fr",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-033-optellen-tot-10-ii.png",
-  "page": "https://profmathia.be/nl/1e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "11:45",
-  "langue": "nl",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/fiches-5e/fiche-5e-022-aires-du-carre-et-du-rectangle.png",
-  "page": "https://profmathia.be/5e-primaire.html",
-  "date": "2026-12-08",
-  "heure": "13:45",
-  "langue": "fr",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-013-kennismaken-met-kommagetallen.png",
-  "page": "https://profmathia.be/nl/4e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "14:45",
-  "langue": "nl",
-  "reseau": "facebook",
-  "reseaux": [
-   "facebook"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-ceb-10s-fr.mp4",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-08",
-  "heure": "07:05",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-6de-leerjaar-10s-nl.mp4",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-08",
-  "heure": "09:05",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-tiktok-6e-primaire.mp4",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-08",
-  "heure": "10:05",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-maths-nl.mp4",
-  "page": "https://profmathia.be/nl/",
-  "date": "2026-12-08",
-  "heure": "12:05",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/mathia-tiktok-lecon-exercice.mp4",
-  "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
-  "date": "2026-12-08",
-  "heure": "13:05",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-9x16.mp4",
-  "page": "https://profmathia.be/",
-  "date": "2026-12-08",
-  "heure": "17:05",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/images/defi-3e-84-moins-37.png",
-  "page": "https://profmathia.be/3e-primaire-la-soustraction-en-colonnes.html",
-  "date": "2026-12-08",
-  "heure": "20:05",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "reseaux": [
-   "tiktok"
-  ],
-  "type": "media-utilisateur"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-ceb-01-fr.mp4",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-3de-nl.mp4",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-fille-01-fr.mp4",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-uil-oefening-6de.mp4",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-hibou-exercice-6e.mp4",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-5de-nl.mp4",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-6e/fiche-6e-014-priorites-operatoires.png",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-012-hele-en-halve-uren.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-parents-3e-fr.mp4",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-010-bewerkingen-strategieen-kiezen.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-3e/fiche-3e-007-tables-de-3-4-6-et-8.png",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-019-omtrek-van-het-vierkant-en-de-rechthoek.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-051-getalbegrip-sprongen-op-de-getallenas.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-016-angles-triangles-et-quadrilateres.png",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-020-kloktijden-en-tijdsduur.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-4e/fiche-4e-012-moitie-tiers-et-quart.png",
-  "date": "2026-12-09",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-015-tellen-met-munten.png",
-  "date": "2026-12-09",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-enigme-6e-01-fr.mp4",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-007-fractions-comparaison-et-equivalences.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/enseignante-presentation-16x9.mp4",
-  "page": "https://profmathia.be/",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-001-getallen-tot-1-000.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-001-grote-getallen-lezen.png",
-  "page": "https://profmathia.be/nl/5e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-2de-nl.mp4",
-  "page": "https://profmathia.be/nl/2e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-1re/fiche-1re-017-les-jours-de-la-semaine.png",
-  "page": "https://profmathia.be/1re-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-tiktok-6e-primaire-10s.mp4",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-018-meetkunde-symmetrie.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/defi-troisieme-angle.png",
-  "page": "https://profmathia.be/article-les-triangles.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-164-calculs-a-trous-et-egalites-iv.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-073-problemen-oplossen-recepten-aanpassen.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-4de-nl.mp4",
-  "page": "https://profmathia.be/nl/4e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/parent-difficultes-maths.mp4",
-  "page": "https://profmathia.be/",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-007-samen-5-maken.png",
-  "page": "https://profmathia.be/nl/1e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-6e/fiche-6e-006-fraction-dune-quantite.png",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-5e/fiche-5e-017-mesures-de-longueur.png",
-  "page": "https://profmathia.be/5e-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-023-een-kleine-tabel-lezen.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-6de-nl.mp4",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-022-massa-en-gewichten.png",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-2e/fiche-2e-022-continuer-des-motifs.png",
-  "page": "https://profmathia.be/2e-primaire.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/hibou-profmathia-v3.mp4",
-  "page": "https://profmathia.be/",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-016-hele-uren-lezen.png",
-  "page": "https://profmathia.be/nl/1e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-ouders-cahier-6de-nl.mp4",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-10",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/defi-2e-28-plus-7.png",
-  "page": "https://profmathia.be/2e-primaire-calcul-mental-9-et-9.html",
-  "date": "2026-12-10",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/mathia-tiktok-voix-dessin-anime.mp4",
-  "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-003-strategies-de-calcul-mental.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/astuce-multiplier-par-9-doigts.png",
-  "page": "https://profmathia.be/article-astuces-tables-7-8-9.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-014-kommagetallen-lezen.png",
-  "page": "https://profmathia.be/nl/5e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-029-schaal-op-kaarten.png",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-3e/fiche-3e-015-lire-lheure-sur-une-horloge.png",
-  "page": "https://profmathia.be/3e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/defi-5e-mesures.png",
-  "page": "https://profmathia.be/5e-primaire-grandeurs.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-001-getalbegrip-plaatswaarde.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-005-division-quotient-reste-et-decision.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-023-even-en-oneven-getallen.png",
-  "page": "https://profmathia.be/nl/2e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-6e/fiche-6e-016-criteres-de-divisibilite.png",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-010-samen-10-maken.png",
-  "page": "https://profmathia.be/nl/1e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-parents-2e-fr.mp4",
-  "page": "https://profmathia.be/2e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/defi-ceb-chocolat.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-022-problemen-oplossen-een-klasuitstap.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-2e/fiche-2e-007-soustraire-jusqua-100.png",
-  "page": "https://profmathia.be/2e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-020-oppervlakte-in-hokjes.png",
-  "page": "https://profmathia.be/nl/4e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-5e/fiche-5e-025-proportionnalite-et-problemes.png",
-  "page": "https://profmathia.be/5e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/profmathia-multiplication-5e-fiche-01.png",
-  "page": "https://profmathia.be/5e-primaire-calcul.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-018-vlakke-figuren-herkennen.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-11",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/images/defi-piege-priorites.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-pub-parents-4e-fr.mp4",
-  "page": "https://profmathia.be/4e-primaire.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-ceb-matiere-01-fr.mp4",
-  "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
-  "date": "2026-12-11",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-049-een-staafdiagram-lezen-ii.png",
-  "page": "https://profmathia.be/nl/4e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/videos/profmathia-enfant-05-fr.mp4",
-  "page": "https://profmathia.be/4e-primaire-les-fractions-simples.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-015-kloklezen-hele-en-halve-uren.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-6e/fiche-6e-083-translations-sur-quadrillage.png",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-026-grote-getallen-lezen-ii.png",
-  "page": "https://profmathia.be/nl/5e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-001-numeration-et-valeur-des-chiffres.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-015-zwaarder-of-lichter.png",
-  "page": "https://profmathia.be/nl/2e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "tiktok",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-3e/fiche-3e-001-les-nombres-jusqua-1-000.png",
-  "page": "https://profmathia.be/3e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-024-een-eenvoudige-tabel-lezen.png",
-  "page": "https://profmathia.be/nl/2e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-5e/fiche-5e-034-comprendre-les-fractions-ii.png",
-  "page": "https://profmathia.be/5e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-042-kies-de-juiste-bewerking-ii.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-2e/fiche-2e-045-reconnaitre-des-solides-ii.png",
-  "page": "https://profmathia.be/2e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-052-getalbegrip-getallen-bouwen.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-4e/fiche-4e-020-aires-en-carreaux.png",
-  "page": "https://profmathia.be/4e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-008-handig-hoofdrekenen.png",
-  "page": "https://profmathia.be/nl/6e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "facebook",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-028-de-getallen-van-11-tot-20-ii.png",
-  "page": "https://profmathia.be/nl/1e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-1re/fiche-1re-021-continuer-des-suites-de-formes.png",
-  "page": "https://profmathia.be/1re-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-030-delen-en-verdelen-ii.png",
-  "page": "https://profmathia.be/nl/5e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-6e/fiche-6e-036-solides-et-volumes.png",
-  "page": "https://profmathia.be/6e-primaire.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-068-meetkunde-spiegelen-en-herkennen.png",
-  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-182-defi-ceb-organiser-un-tournoi.png",
-  "page": "https://profmathia.be/ceb-2027.html",
-  "date": "2026-12-12",
-  "langue": "fr",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- },
- {
-  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-005-aftrekken-tot-1-000.png",
-  "page": "https://profmathia.be/nl/3e-leerjaar.html",
-  "date": "2026-12-12",
-  "langue": "nl",
-  "reseau": "pinterest",
-  "type": "media-fourni"
- }
+  {
+    "page": "https://profmathia.be/3e-primaire-les-tables-de-multiplication.html",
+    "date": "2026-12-07",
+    "type": "image-du-site",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/4e-primaire-les-fractions-simples.html",
+    "date": "2026-12-08",
+    "type": "modele",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/2e-primaire-calcul-mental-9-et-9.html",
+    "date": "2026-12-09",
+    "type": "image-du-site",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/2e-primaire-mesurer-en-cm-et-en-m.html",
+    "date": "2026-12-10",
+    "type": "modele",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "page": "https://profmathia.be/1re-primaire-additions-simples.html",
+    "date": "2026-12-11",
+    "type": "image-du-site",
+    "reseaux": [
+      "facebook",
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-psy-parents-fr.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-psy-ouders-nl.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-enigme-6e-fr.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-wiskunde-01-nl.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-classe-maths-10s.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-kind-05-nl.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "tiktok"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-maths-v2.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-nl-presentatie.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/defi-6e-fractions.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/truc-vermenigvuldigen-met-9-vingers.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/tableau-1re-6e-primaire.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-jade-01-nl.mp4",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "facebook"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-fractions-6e.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-breuken-6de.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-multiplication-6e-fiche-01.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/grote-getallen-lezen.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-grandeurs-6e-fiche-01.png",
+    "date": "2026-12-07",
+    "type": "media-utilisateur",
+    "reseaux": [
+      "pinterest"
+    ]
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-043-strategies-de-calcul-mental-iii.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-08",
+    "heure": "07:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-005-getalbegrip-veelvouden-en-patronen.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "08:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re/fiche-1re-014-partager-en-deux-parts-egales.png",
+    "page": "https://profmathia.be/1re-primaire.html",
+    "date": "2026-12-08",
+    "heure": "09:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-043-gemiddelde-berekenen.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "10:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-006-petites-tables-de-multiplication.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-08",
+    "heure": "11:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-025-een-eenvoudig-staafdiagram-lezen.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "13:05",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "reseaux": [
+      "pinterest"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-052-heures-horaires-et-durees-iii.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-08",
+    "heure": "07:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-011-metend-rekenen-lengte-en-afstand.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "08:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-4e-7-fois-x-56.png",
+    "page": "https://profmathia.be/article-astuces-tables-7-8-9.html",
+    "date": "2026-12-08",
+    "heure": "10:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-033-optellen-tot-10-ii.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "11:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e/fiche-5e-022-aires-du-carre-et-du-rectangle.png",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-08",
+    "heure": "13:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-013-kennismaken-met-kommagetallen.png",
+    "page": "https://profmathia.be/nl/4e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "14:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "reseaux": [
+      "facebook"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-ceb-10s-fr.mp4",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-08",
+    "heure": "07:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-6de-leerjaar-10s-nl.mp4",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-08",
+    "heure": "09:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-tiktok-6e-primaire.mp4",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-08",
+    "heure": "10:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-maths-nl.mp4",
+    "page": "https://profmathia.be/nl/",
+    "date": "2026-12-08",
+    "heure": "12:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/mathia-tiktok-lecon-exercice.mp4",
+    "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
+    "date": "2026-12-08",
+    "heure": "13:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-9x16.mp4",
+    "page": "https://profmathia.be/",
+    "date": "2026-12-08",
+    "heure": "17:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-3e-84-moins-37.png",
+    "page": "https://profmathia.be/3e-primaire-la-soustraction-en-colonnes.html",
+    "date": "2026-12-08",
+    "heure": "20:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "reseaux": [
+      "tiktok"
+    ],
+    "type": "media-utilisateur"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-ceb-01-fr.mp4",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-3de-nl.mp4",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-fille-01-fr.mp4",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-uil-oefening-6de.mp4",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-hibou-exercice-6e.mp4",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-5de-nl.mp4",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e/fiche-6e-014-priorites-operatoires.png",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-012-hele-en-halve-uren.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-3e-fr.mp4",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-010-bewerkingen-strategieen-kiezen.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-007-tables-de-3-4-6-et-8.png",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-019-omtrek-van-het-vierkant-en-de-rechthoek.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-051-getalbegrip-sprongen-op-de-getallenas.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-016-angles-triangles-et-quadrilateres.png",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-020-kloktijden-en-tijdsduur.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-4e/fiche-4e-012-moitie-tiers-et-quart.png",
+    "date": "2026-12-09",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-015-tellen-met-munten.png",
+    "date": "2026-12-09",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-enigme-6e-01-fr.mp4",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-007-fractions-comparaison-et-equivalences.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/enseignante-presentation-16x9.mp4",
+    "page": "https://profmathia.be/",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-001-getallen-tot-1-000.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-001-grote-getallen-lezen.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-2de-nl.mp4",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re/fiche-1re-017-les-jours-de-la-semaine.png",
+    "page": "https://profmathia.be/1re-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-tiktok-6e-primaire-10s.mp4",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-018-meetkunde-symmetrie.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-troisieme-angle.png",
+    "page": "https://profmathia.be/article-les-triangles.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-164-calculs-a-trous-et-egalites-iv.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-073-problemen-oplossen-recepten-aanpassen.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-4de-nl.mp4",
+    "page": "https://profmathia.be/nl/4e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/parent-difficultes-maths.mp4",
+    "page": "https://profmathia.be/",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-007-samen-5-maken.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e/fiche-6e-006-fraction-dune-quantite.png",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e/fiche-5e-017-mesures-de-longueur.png",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-023-een-kleine-tabel-lezen.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-6de-nl.mp4",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-022-massa-en-gewichten.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e/fiche-2e-022-continuer-des-motifs.png",
+    "page": "https://profmathia.be/2e-primaire.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/hibou-profmathia-v3.mp4",
+    "page": "https://profmathia.be/",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-016-hele-uren-lezen.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-ouders-cahier-6de-nl.mp4",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-10",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-2e-28-plus-7.png",
+    "page": "https://profmathia.be/2e-primaire-calcul-mental-9-et-9.html",
+    "date": "2026-12-10",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/mathia-tiktok-voix-dessin-anime.mp4",
+    "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-003-strategies-de-calcul-mental.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/astuce-multiplier-par-9-doigts.png",
+    "page": "https://profmathia.be/article-astuces-tables-7-8-9.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-014-kommagetallen-lezen.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-029-schaal-op-kaarten.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-015-lire-lheure-sur-une-horloge.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-5e-mesures.png",
+    "page": "https://profmathia.be/5e-primaire-grandeurs.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-001-getalbegrip-plaatswaarde.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-005-division-quotient-reste-et-decision.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-023-even-en-oneven-getallen.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e/fiche-6e-016-criteres-de-divisibilite.png",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-010-samen-10-maken.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-2e-fr.mp4",
+    "page": "https://profmathia.be/2e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-ceb-chocolat.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-022-problemen-oplossen-een-klasuitstap.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e/fiche-2e-007-soustraire-jusqua-100.png",
+    "page": "https://profmathia.be/2e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-020-oppervlakte-in-hokjes.png",
+    "page": "https://profmathia.be/nl/4e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e/fiche-5e-025-proportionnalite-et-problemes.png",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-multiplication-5e-fiche-01.png",
+    "page": "https://profmathia.be/5e-primaire-calcul.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-018-vlakke-figuren-herkennen.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-11",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-piege-priorites.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-4e-fr.mp4",
+    "page": "https://profmathia.be/4e-primaire.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-ceb-matiere-01-fr.mp4",
+    "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
+    "date": "2026-12-11",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-049-een-staafdiagram-lezen-ii.png",
+    "page": "https://profmathia.be/nl/4e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-enfant-05-fr.mp4",
+    "page": "https://profmathia.be/4e-primaire-les-fractions-simples.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-015-kloklezen-hele-en-halve-uren.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e/fiche-6e-083-translations-sur-quadrillage.png",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-026-grote-getallen-lezen-ii.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-001-numeration-et-valeur-des-chiffres.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-015-zwaarder-of-lichter.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-001-les-nombres-jusqua-1-000.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-024-een-eenvoudige-tabel-lezen.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e/fiche-5e-034-comprendre-les-fractions-ii.png",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-042-kies-de-juiste-bewerking-ii.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e/fiche-2e-045-reconnaitre-des-solides-ii.png",
+    "page": "https://profmathia.be/2e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-052-getalbegrip-getallen-bouwen.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-4e/fiche-4e-020-aires-en-carreaux.png",
+    "page": "https://profmathia.be/4e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-008-handig-hoofdrekenen.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-028-de-getallen-van-11-tot-20-ii.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re/fiche-1re-021-continuer-des-suites-de-formes.png",
+    "page": "https://profmathia.be/1re-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-030-delen-en-verdelen-ii.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e/fiche-6e-036-solides-et-volumes.png",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-068-meetkunde-spiegelen-en-herkennen.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-182-defi-ceb-organiser-un-tournoi.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-12",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-005-aftrekken-tot-1-000.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-12",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-5e-fr.mp4",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "07:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-042-meetkunde-hoeken-en-draaiingen-ii.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "09:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-1re-4-plus-3.png",
+    "page": "https://profmathia.be/1re-primaire-additions-simples.html",
+    "date": "2026-12-13",
+    "heure": "10:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-004-gehele-getallen-vermenigvuldigen.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "12:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-6e-fr.mp4",
+    "page": "https://profmathia.be/6e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "13:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-025-even-en-oneven-getallen.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "15:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-grandeurs-5e-fiche-01.png",
+    "page": "https://profmathia.be/5e-primaire-grandeurs.html",
+    "date": "2026-12-13",
+    "heure": "17:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-009-rekenen-met-negatieve-getallen.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "18:35",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-cahier-6e-fr.mp4",
+    "page": "https://profmathia.be/article-cahier-maths-6e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "20:05",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-022-patronen-voortzetten.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "21:05",
+    "langue": "nl",
+    "reseau": "tiktok",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-008-calculer-avec-des-fractions.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-13",
+    "heure": "07:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-006-kleine-maaltafels.png",
+    "page": "https://profmathia.be/nl/3e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "08:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-013-peser-en-grammes-et-kilogrammes.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "09:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-015-metend-rekenen-schaal-en-inhoud.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "10:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re/fiche-1re-016-lire-les-heures-pile.png",
+    "page": "https://profmathia.be/1re-primaire.html",
+    "date": "2026-12-13",
+    "heure": "11:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-019-mijn-eerste-vormen.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "13:05",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e/fiche-5e-006-calcul-mental-et-astuces.png",
+    "page": "https://profmathia.be/5e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "14:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-022-oppervlakte-van-vierkant-en-rechthoek.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "16:05",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/lire-les-grands-nombres.png",
+    "page": "https://profmathia.be/article-les-grands-nombres.html",
+    "date": "2026-12-13",
+    "heure": "17:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-002-tientallen-en-eenheden.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "20:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/profmathia-division-4e-fiche-01.png",
+    "page": "https://profmathia.be/4e-primaire-calcul.html",
+    "date": "2026-12-13",
+    "heure": "07:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-023-problemen-oplossen-een-schooltuin.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "08:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/fractions-decimaux-pourcentages-16x9.mp4",
+    "page": "https://profmathia.be/6e-primaire-les-pourcentages.html",
+    "date": "2026-12-13",
+    "heure": "10:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-006-volgorde-van-bewerkingen.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "11:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e/fiche-2e-011-mes-premieres-pieces-et-euros.png",
+    "page": "https://profmathia.be/2e-primaire.html",
+    "date": "2026-12-13",
+    "heure": "13:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-004-optellen-tot-20.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "14:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-119-lire-un-tableau-et-justifier-un-choix.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-13",
+    "heure": "16:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-006-de-maaltafels.png",
+    "page": "https://profmathia.be/nl/4e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "17:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re/fiche-1re-011-petites-additions-jusqua-20.png",
+    "page": "https://profmathia.be/1re-primaire.html",
+    "date": "2026-12-13",
+    "heure": "19:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-005-meer-minder-of-evenveel.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-13",
+    "heure": "20:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  }
 ]
