@@ -1356,5 +1356,275 @@
   "langue": "nl",
   "reseau": "facebook",
   "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-010-pourcentages-et-remises.png",
+  "page": "https://profmathia.be/ceb-2027.html",
+  "date": "2026-12-14",
+  "heure": "07:35",
+  "langue": "fr",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-4e/fiche-4e-006-tables-de-multiplication.png",
+  "page": "https://profmathia.be/4e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "07:45",
+  "langue": "fr",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-6e/fiche-6e-013-calcul-mental.png",
+  "page": "https://profmathia.be/6e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "07:05",
+  "langue": "fr",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-1re/fiche-1re-008-additionner-jusqua-10.png",
+  "page": "https://profmathia.be/1re-primaire.html",
+  "date": "2026-12-14",
+  "heure": "09:35",
+  "langue": "fr",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/images/profmathia-100-gratuit.jpg",
+  "page": "https://profmathia.be/",
+  "date": "2026-12-14",
+  "heure": "10:45",
+  "langue": "fr",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-5e/fiche-5e-007-parentheses-et-operations.png",
+  "page": "https://profmathia.be/5e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "10:05",
+  "langue": "fr",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-2e/fiche-2e-012-lheure-pile-et-la-demi-heure.png",
+  "page": "https://profmathia.be/2e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "11:35",
+  "langue": "fr",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-006-divisibilite-et-familles-de-nombres.png",
+  "page": "https://profmathia.be/ceb-2027.html",
+  "date": "2026-12-14",
+  "heure": "13:45",
+  "langue": "fr",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-3e/fiche-3e-014-contenances-et-litres.png",
+  "page": "https://profmathia.be/3e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "13:05",
+  "langue": "fr",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/images/profmathia-division-3e-fiche-01.png",
+  "page": "https://profmathia.be/3e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "14:35",
+  "langue": "fr",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-5e/fiche-5e-014-lire-les-nombres-decimaux.png",
+  "page": "https://profmathia.be/5e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "16:45",
+  "langue": "fr",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-2e/fiche-2e-019-carres-rectangles-triangles-et-cercles.png",
+  "page": "https://profmathia.be/2e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "17:05",
+  "langue": "fr",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-4e/fiche-4e-019-perimetre-du-carre-et-du-rectangle.png",
+  "page": "https://profmathia.be/4e-primaire.html",
+  "date": "2026-12-14",
+  "heure": "17:35",
+  "langue": "fr",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-ceb/fiche-ceb-018-solides-faces-et-patrons.png",
+  "page": "https://profmathia.be/ceb-2027.html",
+  "date": "2026-12-14",
+  "heure": "19:45",
+  "langue": "fr",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/fiches-1re/fiche-1re-025-mes-premiers-petits-problemes.png",
+  "page": "https://profmathia.be/1re-primaire.html",
+  "date": "2026-12-14",
+  "heure": "20:05",
+  "langue": "fr",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-011-eenvoudige-breuken.png",
+  "page": "https://profmathia.be/nl/4e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "08:35",
+  "langue": "nl",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-024-problemen-oplossen-een-tabel-lezen.png",
+  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "08:45",
+  "langue": "nl",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-002-tellen-tot-10.png",
+  "page": "https://profmathia.be/nl/1e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "09:05",
+  "langue": "nl",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-6de-073-problemen-oplossen-recepten-aanpassen.png",
+  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-6e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "10:35",
+  "langue": "nl",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-062-breuken-vereenvoudigen.png",
+  "page": "https://profmathia.be/nl/6e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "11:45",
+  "langue": "nl",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-008-dubbels-en-helften.png",
+  "page": "https://profmathia.be/nl/2e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "12:05",
+  "langue": "nl",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-013-wegen-in-gram-en-kilogram.png",
+  "page": "https://profmathia.be/nl/3e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "13:05",
+  "langue": "nl",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-017-de-dagen-van-de-week.png",
+  "page": "https://profmathia.be/nl/1e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "14:45",
+  "langue": "nl",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-020-meetkunde-coordinaten-en-verplaatsing.png",
+  "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "15:05",
+  "langue": "nl",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-017-lengtematen-omzetten.png",
+  "page": "https://profmathia.be/nl/5e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "16:05",
+  "langue": "nl",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-011-mijn-eerste-munten-en-euros.png",
+  "page": "https://profmathia.be/nl/2e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "17:45",
+  "langue": "nl",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-4de/werkblad-4de-001-eenheden-tientallen-honderdtallen-en-duizendtallen.png",
+  "page": "https://profmathia.be/nl/4e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "18:35",
+  "langue": "nl",
+  "reseau": "tiktok",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-044-kansen-bij-loten-en-dobbelen.png",
+  "page": "https://profmathia.be/nl/6e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "20:35",
+  "langue": "nl",
+  "reseau": "pinterest",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-3de/werkblad-3de-003-getallen-vergelijken-en-ordenen.png",
+  "page": "https://profmathia.be/nl/3e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "20:45",
+  "langue": "nl",
+  "reseau": "facebook",
+  "type": "media-fourni"
+ },
+ {
+  "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-030-snelheid-afstand-en-tijd.png",
+  "page": "https://profmathia.be/nl/6e-leerjaar.html",
+  "date": "2026-12-14",
+  "heure": "21:05",
+  "langue": "nl",
+  "reseau": "tiktok",
+  "type": "media-fourni"
  }
 ]
