@@ -40,5 +40,5 @@ Pinterest et TikTok gardent l'image d'origine.
 
 ## Secondaire (depuis le 21/12)
 - Fiches créées avec le modèle des fiches du primaire : `python3 modele/secondaire/construire.py` (contenu dans `modele/secondaire/fiches.json`, modèle `modele/creer_fiche.py`).
-- Dossiers : `fiches-1re-secondaire`, `fiches-2e-secondaire`. **Secondaire = français seulement, jamais de NL.**
+- Dossiers : `fiches-1re-secondaire`, `fiches-2e-secondaire`, `fiches-3e-secondaire`. **Secondaire = français seulement, jamais de NL.**
 - Pages : https://profmathia.be/secondaire/ (années : …/1re-secondaire.html, …/2e-secondaire.html, etc.). Chaque fiche a sa page dans « page ».

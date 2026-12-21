@@ -322,5 +322,113 @@
    ]
   },
   "page": "https://profmathia.be/secondaire/2e-secondaire-theoreme-de-pythagore.html"
+ },
+ {
+  "id": "3s-01-produits-remarquables",
+  "annee": 3,
+  "page": "https://profmathia.be/secondaire/3e-secondaire-polynomes-produits-remarquables.html",
+  "fr": {
+   "titre": "Les produits remarquables",
+   "cadres": [
+    {
+     "titre": "Développe (a + b)²",
+     "items": [
+      "(x + 3)² = …",
+      "(a + 5)² = …",
+      "(2x + 1)² = …"
+     ]
+    },
+    {
+     "titre": "Développe (a − b)²",
+     "items": [
+      "(x − 4)² = …",
+      "(y − 1)² = …",
+      "(3a − 2)² = …"
+     ]
+    },
+    {
+     "titre": "Développe (a + b)(a − b)",
+     "items": [
+      "(x + 6)(x − 6) = …",
+      "(a − 7)(a + 7) = …",
+      "(2y + 3)(2y − 3) = …"
+     ]
+    },
+    {
+     "titre": "Factorise",
+     "items": [
+      "x² − 25 = …",
+      "a² − 81 = …",
+      "4y² − 9 = …"
+     ]
+    },
+    {
+     "titre": "Complète",
+     "items": [
+      "(x + …)² = x² + 10x + 25",
+      "(… − 3)² = a² − 6a + 9",
+      "x² − … = (x − 8)(x + 8)"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Un carré a un côté de (x + 2) cm. Écris son aire sous forme développée et réduite."
+    }
+   ]
+  }
+ },
+ {
+  "id": "3s-02-racines-carrees",
+  "annee": 3,
+  "page": "https://profmathia.be/secondaire/3e-secondaire-radicaux-racines-carrees.html",
+  "fr": {
+   "titre": "Les racines carrées",
+   "cadres": [
+    {
+     "titre": "Calcule",
+     "items": [
+      "√81 = …",
+      "√0,25 = …",
+      "√121 = …"
+     ]
+    },
+    {
+     "titre": "Simplifie",
+     "items": [
+      "√12 = …",
+      "√50 = …",
+      "√72 = …"
+     ]
+    },
+    {
+     "titre": "Calcule",
+     "items": [
+      "√2 × √8 = …",
+      "√3 × √27 = …",
+      "√50 : √2 = …"
+     ]
+    },
+    {
+     "titre": "Réduis",
+     "items": [
+      "3√5 + 2√5 = …",
+      "7√3 − √3 = …",
+      "√18 + √8 = …"
+     ]
+    },
+    {
+     "titre": "Entre quels entiers ?",
+     "items": [
+      "… < √20 < …",
+      "… < √45 < …",
+      "… < √70 < …"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Un carré a une aire de 50 cm². Calcule la longueur de son côté. Écris-la sous la forme a√b."
+    }
+   ]
+  }
  }
 ]
