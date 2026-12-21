@@ -40,5 +40,5 @@ Pinterest et TikTok gardent l'image d'origine.
 
 ## Secondaire (depuis le 21/12)
 - Fiches créées avec le modèle des fiches du primaire : `python3 modele/secondaire/construire.py` (contenu dans `modele/secondaire/fiches.json`, modèle `modele/creer_fiche.py`).
-- Dossiers : `fiches-1re-secondaire`, `fiches-2e-secondaire`, `fiches-3e-secondaire` (FR) ; `werkbladen-1ste-middelbaar`, `werkbladen-2de-middelbaar`, `werkbladen-3de-middelbaar` (NL).
+- Dossiers : `fiches-1re-secondaire`, `fiches-2e-secondaire`, `fiches-3e-secondaire`. **Secondaire = français seulement, jamais de NL.**
 - En attente : les .json ont une remarque « en attente » tant que l'adresse des pages du secondaire n'est pas connue → pas encore publiées.

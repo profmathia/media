@@ -1,4 +1,4 @@
-"""Crée les fiches du secondaire (FR + NL) à partir de modele/secondaire/fiches.json.
+"""Crée les fiches du secondaire (FR seulement, pas de NL) à partir de modele/secondaire/fiches.json.
 Usage : python3 modele/secondaire/construire.py"""
 import json, os, sys, collections
 ICI = os.path.dirname(os.path.abspath(__file__))
@@ -14,7 +14,7 @@ for d in json.load(open(os.path.join(ICI, "fiches.json"), encoding="utf-8")):
     a = d["annee"]; compte[a] += 1; n = compte[a]
     fr, nl = NIV[a]
     slug = d["id"].split("-", 2)[2]
-    for langue in ("fr", "nl"):
+    for langue in ("fr",):  # secondaire : français seulement (demande du 21/12)
         c = d[langue]
         if langue == "fr":
             dossier = f"fiches-{fr}-secondaire"; nom = f"fiche-{fr}-sec-{n:03d}-{slug}"
