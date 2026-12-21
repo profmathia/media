@@ -2283,5 +2283,95 @@
     "langue": "nl",
     "reseau": "tiktok",
     "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ce1d-secondaire/fiche-ce1d-001-revision.png",
+    "page": "https://profmathia.be/secondaire/ce1d.html",
+    "date": "2026-12-21",
+    "heure": "16:20",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re-secondaire/fiche-1re-sec-001-nombres-relatifs.png",
+    "page": "https://profmathia.be/secondaire/1re-secondaire-les-nombres-relatifs.html",
+    "date": "2026-12-21",
+    "heure": "17:05",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e-secondaire/fiche-2e-sec-004-pythagore.png",
+    "page": "https://profmathia.be/secondaire/2e-secondaire-theoreme-de-pythagore.html",
+    "date": "2026-12-21",
+    "heure": "18:05",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e-secondaire/fiche-3e-sec-001-produits-remarquables.png",
+    "page": "https://profmathia.be/secondaire/3e-secondaire-polynomes-produits-remarquables.html",
+    "date": "2026-12-21",
+    "heure": "19:05",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-4e-secondaire/fiche-4e-sec-001-equations-second-degre.png",
+    "page": "https://profmathia.be/secondaire/4e-secondaire-equations-inequations-second-degre.html",
+    "date": "2026-12-21",
+    "heure": "20:05",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e-secondaire/fiche-5e-sec-001-derivees.png",
+    "page": "https://profmathia.be/secondaire/5e-secondaire-derivees-et-applications.html",
+    "date": "2026-12-21",
+    "heure": "21:15",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ce1d-secondaire/fiche-ce1d-001-revision.png",
+    "page": "https://profmathia.be/secondaire/ce1d.html",
+    "date": "2026-12-21",
+    "heure": "16:15",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-1re-secondaire/fiche-1re-sec-001-nombres-relatifs.png",
+    "page": "https://profmathia.be/secondaire/1re-secondaire-les-nombres-relatifs.html",
+    "date": "2026-12-21",
+    "heure": "18:15",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-2e-secondaire/fiche-2e-sec-002-equations.png",
+    "page": "https://profmathia.be/secondaire/2e-secondaire-equations-premier-degre.html",
+    "date": "2026-12-21",
+    "heure": "20:15",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e-secondaire/fiche-6e-sec-001-exponentielles-logarithmes.png",
+    "page": "https://profmathia.be/secondaire/6e-secondaire-exponentielles-logarithmes.html",
+    "date": "2026-12-21",
+    "heure": "21:30",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
   }
 ]
