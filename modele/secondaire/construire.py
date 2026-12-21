@@ -6,12 +6,19 @@ RACINE = os.path.dirname(os.path.dirname(ICI))
 sys.path.insert(0, os.path.dirname(ICI))
 from creer_fiche import fiche
 
-NIV = {1: ("1re", "1ste"), 2: ("2e", "2de"), 3: ("3e", "3de")}
+NIV = {1: ("1re", "1ste"), 2: ("2e", "2de"), 3: ("3e", "3de"), 4: ("4e", ""), 5: ("5e", ""), 6: ("6e", "")}
 SLUG_NL = {"nombres-relatifs": "gehele-getallen", "priorites": "volgorde-bewerkingen", "reduire-expressions": "lettervormen-herleiden",
            "equations": "vergelijkingen", "puissances": "machten", "pythagore": "pythagoras"}
 compte = collections.Counter()
 for d in json.load(open(os.path.join(ICI, "fiches.json"), encoding="utf-8")):
     a = d["annee"]; compte[a] += 1; n = compte[a]
+    if a == "ce1d":
+        c = d["fr"]; out = os.path.join(RACINE, "medias-utilisateur", "fiches-ce1d-secondaire"); os.makedirs(out, exist_ok=True)
+        nom = f"fiche-ce1d-{n:03d}-{d['id'].split('-', 2)[2]}"
+        fiche(dict(langue="fr", niveau="CE1D (2e-3e sec.)", bande="CE1D MATHS", numero=f"FICHE {n:02d}", titre=c["titre"], cadres=c["cadres"]), os.path.join(out, nom + ".png"))
+        json.dump({"type": "image", "langue": "fr", "page": d["page"], "sujet": f"Fiche CE1D maths n°{n} : {c['titre']}", "reseaux": ["pinterest", "facebook"]},
+                  open(os.path.join(out, nom + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("fiches-ce1d-secondaire/" + nom + ".png"); continue
     fr, nl = NIV[a]
     slug = d["id"].split("-", 2)[2]
     for langue in ("fr",):  # secondaire : français seulement (demande du 21/12)

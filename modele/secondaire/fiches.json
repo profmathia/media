@@ -430,5 +430,383 @@
     }
    ]
   }
+ },
+ {
+  "id": "4s-01-equations-second-degre",
+  "annee": 4,
+  "page": "https://profmathia.be/secondaire/4e-secondaire-equations-inequations-second-degre.html",
+  "fr": {
+   "titre": "Équations du 2e degré",
+   "cadres": [
+    {
+     "titre": "Résous",
+     "items": [
+      "x² = 49",
+      "x² − 16 = 0",
+      "2x² = 50"
+     ]
+    },
+    {
+     "titre": "Produit nul",
+     "items": [
+      "x(x − 3) = 0",
+      "(x + 2)(x − 5) = 0",
+      "(2x − 1)(x + 4) = 0"
+     ]
+    },
+    {
+     "titre": "Calcule Δ = b² − 4ac",
+     "items": [
+      "x² + 5x + 6 = 0",
+      "x² − 4x + 4 = 0",
+      "x² + x + 3 = 0"
+     ]
+    },
+    {
+     "titre": "Résous",
+     "items": [
+      "x² − 5x + 6 = 0",
+      "x² + 2x − 8 = 0",
+      "2x² − 3x − 2 = 0"
+     ]
+    },
+    {
+     "titre": "Combien de solutions ?",
+     "items": [
+      "x² + 4 = 0",
+      "x² − 6x + 9 = 0",
+      "x² − 7x + 10 = 0"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Un rectangle a une aire de 24 m². Sa longueur dépasse sa largeur de 2 m. Quelles sont ses dimensions ?"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4s-02-equations-droites",
+  "annee": 4,
+  "page": "https://profmathia.be/secondaire/4e-secondaire-equations-droites-plan.html",
+  "fr": {
+   "titre": "Équations de droites",
+   "cadres": [
+    {
+     "titre": "Pente de la droite AB",
+     "items": [
+      "A(1 ; 2) et B(3 ; 8)",
+      "A(0 ; 5) et B(2 ; 1)",
+      "A(−1 ; 4) et B(3 ; 4)"
+     ]
+    },
+    {
+     "titre": "Pente et ordonnée à l'origine",
+     "items": [
+      "y = 3x − 2",
+      "y = −x + 5",
+      "y = ½x"
+     ]
+    },
+    {
+     "titre": "Sur la droite y = 2x + 1 ?",
+     "items": [
+      "P(2 ; 5)",
+      "P(−1 ; −1)",
+      "P(3 ; 6)"
+     ]
+    },
+    {
+     "titre": "Trouve l'équation",
+     "items": [
+      "pente 2, passe par (0 ; 3)",
+      "pente −1, passe par (2 ; 4)",
+      "passe par (1 ; 1) et (3 ; 5)"
+     ]
+    },
+    {
+     "titre": "Parallèles ? Oui ou non",
+     "items": [
+      "y = 2x + 1 et y = 2x − 4",
+      "y = 3x et y = −3x + 1",
+      "y = ½x + 2 et 2y = x"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Un taxi coûte 3 € de prise en charge, plus 2 € par km. Écris le prix y en fonction du nombre de km x. Combien coûtent 8 km ?"
+    }
+   ]
+  }
+ },
+ {
+  "id": "5s-01-derivees",
+  "annee": 5,
+  "page": "https://profmathia.be/secondaire/5e-secondaire-derivees-et-applications.html",
+  "fr": {
+   "titre": "Les dérivées",
+   "cadres": [
+    {
+     "titre": "Dérive",
+     "items": [
+      "f(x) = x³",
+      "f(x) = 5x²",
+      "f(x) = 7x − 2"
+     ]
+    },
+    {
+     "titre": "Dérive",
+     "items": [
+      "f(x) = x² + 3x − 1",
+      "f(x) = 2x³ − x²",
+      "f(x) = 4 − x⁴"
+     ]
+    },
+    {
+     "titre": "Dérive",
+     "items": [
+      "f(x) = √x",
+      "f(x) = 1/x",
+      "f(x) = (x + 1)²"
+     ]
+    },
+    {
+     "titre": "Nombre dérivé",
+     "items": [
+      "f(x) = x², f′(3) = …",
+      "f(x) = x³ − x, f′(1) = …",
+      "f(x) = 3x² + 2x, f′(−1) = …"
+     ]
+    },
+    {
+     "titre": "Croissante ou décroissante ?",
+     "items": [
+      "f(x) = x² en x = −2",
+      "f(x) = x³ en x = 1",
+      "f(x) = −2x + 5"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Une balle est lancée vers le haut. Sa hauteur (en m) après t secondes est h(t) = 20t − 5t². À quel moment est-elle la plus haute ?"
+    }
+   ]
+  }
+ },
+ {
+  "id": "5s-02-suites",
+  "annee": 5,
+  "page": "https://profmathia.be/secondaire/5e-secondaire-suites-numeriques.html",
+  "fr": {
+   "titre": "Les suites numériques",
+   "cadres": [
+    {
+     "titre": "Termes suivants",
+     "items": [
+      "3 ; 7 ; 11 ; … ; …",
+      "2 ; 6 ; 18 ; … ; …",
+      "50 ; 45 ; 40 ; … ; …"
+     ]
+    },
+    {
+     "titre": "Arithmétique ou géométrique ?",
+     "items": [
+      "5 ; 10 ; 20 ; 40",
+      "1 ; 4 ; 7 ; 10",
+      "81 ; 27 ; 9 ; 3"
+     ]
+    },
+    {
+     "titre": "Suite arithmétique : u₁₀ ?",
+     "items": [
+      "u₁ = 2 et r = 3",
+      "u₁ = 10 et r = −2",
+      "u₁ = 0,5 et r = 0,5"
+     ]
+    },
+    {
+     "titre": "Suite géométrique : u₅ ?",
+     "items": [
+      "u₁ = 1 et q = 2",
+      "u₁ = 3 et q = 3",
+      "u₁ = 64 et q = ½"
+     ]
+    },
+    {
+     "titre": "Calcule la somme",
+     "items": [
+      "1 + 2 + 3 + … + 100",
+      "2 + 4 + 6 + … + 20",
+      "1 + 2 + 4 + 8 + 16 + 32"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Léo économise 5 € la 1re semaine, puis 2 € de plus chaque semaine. Combien économise-t-il la 10e semaine ?"
+    }
+   ]
+  }
+ },
+ {
+  "id": "6s-01-exponentielles-logarithmes",
+  "annee": 6,
+  "page": "https://profmathia.be/secondaire/6e-secondaire-exponentielles-logarithmes.html",
+  "fr": {
+   "titre": "Exponentielles et logarithmes",
+   "cadres": [
+    {
+     "titre": "Calcule",
+     "items": [
+      "log 1000 = …",
+      "log₂ 32 = …",
+      "ln e³ = …"
+     ]
+    },
+    {
+     "titre": "Simplifie",
+     "items": [
+      "e² × e⁵ = …",
+      "e⁸ : e³ = …",
+      "(e²)⁴ = …"
+     ]
+    },
+    {
+     "titre": "Écris avec un seul log",
+     "items": [
+      "log 2 + log 5 = …",
+      "log 40 − log 4 = …",
+      "3 log 2 = …"
+     ]
+    },
+    {
+     "titre": "Résous",
+     "items": [
+      "2ˣ = 16",
+      "eˣ = 1",
+      "10ˣ = 0,001"
+     ]
+    },
+    {
+     "titre": "Résous",
+     "items": [
+      "ln x = 0",
+      "log x = 2",
+      "log₃ x = 4"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Une population de 1000 bactéries double chaque heure. Après combien d'heures atteint-elle 64 000 bactéries ?"
+    }
+   ]
+  }
+ },
+ {
+  "id": "6s-02-primitives-integrales",
+  "annee": 6,
+  "page": "https://profmathia.be/secondaire/6e-secondaire-primitives-calcul-integral.html",
+  "fr": {
+   "titre": "Primitives et intégrales",
+   "cadres": [
+    {
+     "titre": "Une primitive de",
+     "items": [
+      "f(x) = 3x²",
+      "f(x) = 4x",
+      "f(x) = 5"
+     ]
+    },
+    {
+     "titre": "Une primitive de",
+     "items": [
+      "f(x) = x³ + 2x",
+      "f(x) = 6x² − 4x + 1",
+      "f(x) = eˣ"
+     ]
+    },
+    {
+     "titre": "Calcule",
+     "items": [
+      "∫₀² 2x dx = …",
+      "∫₀¹ 3x² dx = …",
+      "∫₁³ 1 dx = …"
+     ]
+    },
+    {
+     "titre": "Calcule",
+     "items": [
+      "∫₀² x³ dx = …",
+      "∫₁² (2x + 1) dx = …",
+      "∫₀¹ eˣ dx = …"
+     ]
+    },
+    {
+     "titre": "Vrai ou faux ?",
+     "items": [
+      "(x²)′ = 2x",
+      "(ln x)′ = 1/x",
+      "∫₀¹ x dx = 1"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Calcule l'aire entre la courbe y = x², l'axe des x et les droites x = 0 et x = 3."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ce1d-01-revision",
+  "annee": "ce1d",
+  "page": "https://profmathia.be/secondaire/ce1d.html",
+  "fr": {
+   "titre": "Révision CE1D maths",
+   "cadres": [
+    {
+     "titre": "Calcule",
+     "items": [
+      "(−3) × (−4) + 2 = …",
+      "15 − 3 × (2 − 7) = …",
+      "(−2)³ + 10 = …"
+     ]
+    },
+    {
+     "titre": "Fractions",
+     "items": [
+      "2/3 + 1/6 = …",
+      "3/4 × 8/9 = …",
+      "5/6 : 5/3 = …"
+     ]
+    },
+    {
+     "titre": "Résous",
+     "items": [
+      "3x − 7 = 11",
+      "2(x − 1) = x + 4",
+      "x : 2 + 3 = 8"
+     ]
+    },
+    {
+     "titre": "Pourcentages",
+     "items": [
+      "20 % de 45 = …",
+      "80 € moins 25 % = …",
+      "12 sur 48 = … %"
+     ]
+    },
+    {
+     "titre": "Géométrie (π ≈ 3,14)",
+     "items": [
+      "3e angle : 50° et 60°",
+      "Aire du disque, r = 3 cm",
+      "Hypoténuse : 9 et 12"
+     ]
+    },
+    {
+     "titre": "Résous le problème",
+     "probleme": "Un vélo coûte 240 €. Le magasin fait une réduction de 15 %. Quel est le nouveau prix ?"
+    }
+   ]
+  }
  }
 ]
