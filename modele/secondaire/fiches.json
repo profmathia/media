@@ -53,14 +53,14 @@
     {"titre": "Résous", "items": ["3x = 21", "5x = −30", "x : 4 = 3"]},
     {"titre": "Résous", "items": ["2x + 5 = 17", "4x − 3 = 13", "3x + 8 = 2"]},
     {"titre": "Résous", "items": ["5x = 2x + 12", "7x − 4 = 3x + 8", "2(x + 1) = 10"]},
-    {"titre": "Solution ? Oui ou non", "items": ["x = 3 : 2x + 1 = 7", "x = −2 : 3x + 4 = 10", "x = 5 : 4x − 5 = 15"]},
+    {"titre": "Solution ? Oui ou non", "items": ["2x + 1 = 7 (x = 3)", "3x + 4 = 10 (x = −2)", "4x − 5 = 15 (x = 5)"]},
     {"titre": "Résous le problème", "probleme": "Je pense à un nombre. Je le multiplie par 3 et j'ajoute 7. J'obtiens 34. Quel est ce nombre ?"}]},
   "nl": {"titre": "Vergelijkingen oplossen", "cadres": [
     {"titre": "Los op", "items": ["x + 7 = 12", "x − 4 = 9", "15 + x = 6"]},
     {"titre": "Los op", "items": ["3x = 21", "5x = −30", "x : 4 = 3"]},
     {"titre": "Los op", "items": ["2x + 5 = 17", "4x − 3 = 13", "3x + 8 = 2"]},
     {"titre": "Los op", "items": ["5x = 2x + 12", "7x − 4 = 3x + 8", "2(x + 1) = 10"]},
-    {"titre": "Oplossing? Ja of nee", "items": ["x = 3 : 2x + 1 = 7", "x = −2 : 3x + 4 = 10", "x = 5 : 4x − 5 = 15"]},
+    {"titre": "Oplossing? Ja of nee", "items": ["2x + 1 = 7 (x = 3)", "3x + 4 = 10 (x = −2)", "4x − 5 = 15 (x = 5)"]},
     {"titre": "Los het vraagstuk op", "probleme": "Ik denk aan een getal. Ik vermenigvuldig het met 3 en tel er 7 bij. Ik krijg 34. Welk getal is het?"}]}},
 
  {"id": "2s-03-puissances", "annee": 2,

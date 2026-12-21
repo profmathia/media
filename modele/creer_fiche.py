@@ -35,9 +35,9 @@ COULEURS = [(0, 110, 106), (22, 79, 190), (118, 42, 147), (157, 76, 0), (173, 57
 
 TEXTES = {
     "fr": {"sous": "Exercices de maths gratuits", "maths": "MATHS", "calcul": "Calcul", "reponse": "Réponse",
-           "pied": "Retrouve les exercices gratuits sur profmathia.be"},
+           "pied": "Exercices gratuits sur"},
     "nl": {"sous": "Gratis wiskundeoefeningen", "maths": "WISKUNDE", "calcul": "Berekening", "reponse": "Antwoord",
-           "pied": "Vind gratis oefeningen op profmathia.be"},
+           "pied": "Gratis oefeningen op"},
 }
 
 
@@ -97,9 +97,10 @@ def fiche(p, sortie):
         masque = Image.new("L", med.size, 0)
         ImageDraw.Draw(masque).ellipse((0, 0, med.size[0] - 1, med.size[1] - 1), fill=255)
         img.paste(med, (70, 54), masque)
-    d.rounded_rectangle((200, 60, 662, 126), 16, fill=JAUNE)
-    centre(d, 431, 62, "profmathia.be", f("Inter-Bold.otf", 52), NUIT)
-    d.text((205, 134), T["sous"], font=f("Inter-SemiBold.otf", 25), fill=(255, 255, 255))
+    d.rounded_rectangle((194, 54, 684, 140), 20, fill=JAUNE)
+    fpm = ajuste(d, "profmathia.be", "InterDisplay-Bold.otf", 72, 460)
+    centre(d, 439, 97 - fpm.size * 0.62, "profmathia.be", fpm, NUIT)
+    centre(d, 439, 145, T["sous"], f("Inter-SemiBold.otf", 22), (255, 255, 255))
     d.line((698, 74, 698, 146), fill=(90, 115, 190), width=2)
     centre(d, 822, 78, T["maths"], f("Inter-Bold.otf", 26), (255, 255, 255))
     centre(d, 822, 116, p["niveau"], ajuste(d, p["niveau"], "Inter-Medium.otf", 20, 230), (255, 255, 255))
@@ -155,9 +156,15 @@ def fiche(p, sortie):
                 pointilles(d, x1 + 30 + d.textlength(lab, font=fl), x2 - 18, yy + 16)
 
     # pied
-    d.rounded_rectangle((56, 1370, 945, 1443), 18, fill=ROUGE)
-    fpd = ajuste(d, T["pied"], "Inter-Bold.otf", 29, 840)
-    centre(d, 500, 1406 - fpd.size * 0.62, T["pied"], fpd, (255, 255, 255))
+    d.rounded_rectangle((56, 1360, 945, 1450), 20, fill=ROUGE)
+    fpd = f("Inter-Bold.otf", 25)
+    fsite = f("InterDisplay-Bold.otf", 50)
+    w1 = d.textlength(T["pied"], font=fpd); w2 = d.textlength("profmathia.be", font=fsite)
+    x = 500 - (w1 + 20 + w2 + 36) / 2
+    d.text((x, 1405 - fpd.size * 0.62), T["pied"], font=fpd, fill=(255, 255, 255))
+    xp = x + w1 + 20
+    d.rounded_rectangle((xp, 1370, xp + w2 + 36, 1440), 16, fill=JAUNE)
+    d.text((xp + 18, 1405 - fsite.size * 0.64), "profmathia.be", font=fsite, fill=NUIT)
     img.save(sortie)
 
 
