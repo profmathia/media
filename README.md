@@ -37,3 +37,8 @@ Sur téléphone, Facebook coupe le haut des images verticales (le « profmathia.
 Pour Facebook, toujours passer l'image par `python3 modele/format_facebook.py <image>` :
 elle est posée entière sur un fond crème 1080 × 1350 (4:5) dans `posts/facebook/`, et c'est ce fichier qu'on publie.
 Pinterest et TikTok gardent l'image d'origine.
+
+## Secondaire (depuis le 21/12)
+- Fiches créées avec le modèle des fiches du primaire : `python3 modele/secondaire/construire.py` (contenu dans `modele/secondaire/fiches.json`, modèle `modele/creer_fiche.py`).
+- Dossiers : `fiches-1re-secondaire`, `fiches-2e-secondaire`, `fiches-3e-secondaire` (FR) ; `werkbladen-1ste-middelbaar`, `werkbladen-2de-middelbaar`, `werkbladen-3de-middelbaar` (NL).
+- En attente : les .json ont une remarque « en attente » tant que l'adresse des pages du secondaire n'est pas connue → pas encore publiées.
