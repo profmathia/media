@@ -142,7 +142,7 @@ def fiche(p, sortie):
                 pointilles(d, x1 + 52, x2 - 18, yy + 52)
         else:
             fp = f("Inter-Medium.otf", 27)
-            txt = re.sub(r" ([?!:;]|°C|cm²|cm|m\\b)", "\u00a0\\1", cad["probleme"])
+            txt = re.sub(r" ([?!:;]|°C|cm²|cm|m\b)", "\u00a0\\1", cad["probleme"])
             lignes = couper(d, txt, fp, x2 - x1 - 40)
             while len(lignes) > 4 and fp.size > 18:
                 fp = f("Inter-Medium.otf", fp.size - 1)
