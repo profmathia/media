@@ -27,8 +27,7 @@ for d in json.load(open(os.path.join(ICI, "fiches.json"), encoding="utf-8")):
         p.update(titre=c["titre"], cadres=c["cadres"])
         out = os.path.join(RACINE, "medias-utilisateur", dossier); os.makedirs(out, exist_ok=True)
         fiche(p, os.path.join(out, nom + ".png"))
-        meta = {"type": "image", "langue": langue, "page": "https://profmathia.be/" + ("nl/" if langue == "nl" else ""),
-                "sujet": sujet, "reseaux": ["pinterest", "facebook"],
-                "remarque": "en attente : adresse de la page du secondaire à confirmer (ne pas publier avant)"}
+        meta = {"type": "image", "langue": langue, "page": d["page"],
+                "sujet": sujet, "reseaux": ["pinterest", "facebook"]}
         json.dump(meta, open(os.path.join(out, nom + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(dossier + "/" + nom + ".png")
