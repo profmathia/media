@@ -2751,5 +2751,194 @@
     "langue": "nl",
     "reseau": "tiktok",
     "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-128-fractions-decimaux-et-pourcentages-ii.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-24",
+    "heure": "07:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-009-groepjes-en-eerste-maaltafels.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "08:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-5e-secondaire/fiche-5e-sec-002-suites.png",
+    "page": "https://profmathia.be/secondaire/5e-secondaire-suites-numeriques.html",
+    "date": "2026-12-24",
+    "heure": "09:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-014-metend-rekenen-omtrek-en-oppervlakte.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "10:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-017-choisir-la-bonne-operation.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-24",
+    "heure": "11:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-030-snelheid-afstand-en-tijd.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "13:05",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e-secondaire/fiche-6e-sec-001-exponentielles-logarithmes.png",
+    "page": "https://profmathia.be/secondaire/6e-secondaire-exponentielles-logarithmes.html",
+    "date": "2026-12-24",
+    "heure": "14:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-024-een-kleine-grafiek-lezen.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "16:05",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-piege-priorites.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-24",
+    "heure": "17:35",
+    "langue": "fr",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-006-hoofdrekenen-met-handige-stappen.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "20:35",
+    "langue": "nl",
+    "reseau": "pinterest",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-ceb/fiche-ceb-128-fractions-decimaux-et-pourcentages-ii.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-24",
+    "heure": "07:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-2de/werkblad-2de-009-groepjes-en-eerste-maaltafels.png",
+    "page": "https://profmathia.be/nl/2e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "08:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-4e-secondaire/fiche-4e-sec-002-equations-droites.png",
+    "page": "https://profmathia.be/secondaire/4e-secondaire-equations-droites-plan.html",
+    "date": "2026-12-24",
+    "heure": "10:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/vlaamse-toetsen/vlaamse-toetsen-4de-014-metend-rekenen-omtrek-en-oppervlakte.png",
+    "page": "https://profmathia.be/nl/vlaamse-toetsen-wiskunde-4e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "11:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-3e/fiche-3e-017-choisir-la-bonne-operation.png",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-24",
+    "heure": "13:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-6de/werkblad-6de-030-snelheid-afstand-en-tijd.png",
+    "page": "https://profmathia.be/nl/6e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "14:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/fiches-6e-secondaire/fiche-6e-sec-002-primitives-integrales.png",
+    "page": "https://profmathia.be/secondaire/6e-secondaire-primitives-calcul-integral.html",
+    "date": "2026-12-24",
+    "heure": "16:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-1ste/werkblad-1ste-024-een-kleine-grafiek-lezen.png",
+    "page": "https://profmathia.be/nl/1e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "17:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/images/defi-piege-priorites.png",
+    "page": "https://profmathia.be/ceb-2027.html",
+    "date": "2026-12-24",
+    "heure": "19:45",
+    "langue": "fr",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/werkbladen-5de/werkblad-5de-006-hoofdrekenen-met-handige-stappen.png",
+    "page": "https://profmathia.be/nl/5e-leerjaar.html",
+    "date": "2026-12-24",
+    "heure": "20:45",
+    "langue": "nl",
+    "reseau": "facebook",
+    "type": "media-fourni"
+  },
+  {
+    "media": "medias-utilisateur/videos/profmathia-pub-parents-3e-fr.mp4",
+    "page": "https://profmathia.be/3e-primaire.html",
+    "date": "2026-12-24",
+    "heure": "18:00",
+    "langue": "fr",
+    "reseau": "tiktok",
+    "type": "media-fourni"
   }
 ]
