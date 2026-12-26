@@ -1,6 +1,8 @@
 import numpy as np, wave, sys
 sys.path.insert(0,'.')
-from render import SCENES, CUES
+import importlib
+mod=importlib.import_module(sys.argv[1] if len(sys.argv)>1 else 'render')
+SCENES,CUES=mod.R.SCENES if hasattr(mod,'R') else mod.SCENES, mod.R.CUES if hasattr(mod,'R') else mod.CUES
 SR=44100
 total=sum(d for _,_,d in SCENES)
 N=int(total*SR)+SR
@@ -34,6 +36,6 @@ for name,_,d in SCENES:
 # fade out end
 fo=int(1.5*SR); e=int(total*SR); out[e-fo:e]*=np.linspace(1,0,fo); out[e:]=0
 out=out[:e]; out/=max(1e-9,np.abs(out).max())/0.85
-w=wave.open('sound.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+w=wave.open(sys.argv[2] if len(sys.argv)>2 else 'sound.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
 w.writeframes((out*32767).astype(np.int16).tobytes()); w.close()
 print(total)
