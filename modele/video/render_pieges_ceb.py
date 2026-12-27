@@ -18,12 +18,12 @@ def make_check(d=120):
 CHECK = make_check()
 
 PIEGES = [
-    # (titre, question (lignes), mauvaise réponse, bonne réponse, règle)
-    ('Le × avant le +', ['6 + 4 × 2 = ?'], '20', '14', ['4 × 2 = 8, puis 6 + 8']),
-    ('Les nombres à virgule', ['Le plus grand :', '0,8 ou 0,75 ?'], '0,75', '0,8', ['0,8 = 0,80 et 80 > 75']),
-    ('Les heures', ['1,5 h = ?'], '1 h 50 min', '1 h 30 min', ['1 h = 60 min, pas 100 !', '0,5 h = 30 min']),
-    ('Périmètre ou aire ?', ['Rectangle de 5 m sur 3 m.', 'Son périmètre ?'], '15 m', '16 m', ['Le périmètre, c’est le tour :', '5 + 3 + 5 + 3 = 16']),
-    ('Les fractions', ['1/2 + 1/3 = ?'], '2/5', '5/6', ['Même dénominateur d’abord :', '3/6 + 2/6 = 5/6']),
+    # (titre, question (lignes), mauvaise réponse, bonne réponse, explication étape par étape)
+    ('Le × avant le +', ['6 + 4 × 2 = ?'], '20', '14', ['6 + (4 × 2)', '= 6 + 8', '= 14']),
+    ('Les nombres à virgule', ['Le plus grand :', '0,8 ou 0,75 ?'], '0,75', '0,8', ['0,8 = 0,80', '0,80 > 0,75', 'donc 0,8 est plus grand']),
+    ('Les heures', ['1,5 h = ?'], '1 h 50 min', '1 h 30 min', ['1 h = 60 min (pas 100)', '0,5 h = 30 min', '1,5 h = 1 h 30 min']),
+    ('Périmètre ou aire ?', ['Rectangle de 5 m sur 3 m.', 'Son périmètre ?'], '15 m', '16 m', ['Le tour : 5 + 3 + 5 + 3', '= 8 + 8', '= 16 m']),
+    ('Les fractions', ['1/2 + 1/3 = ?'], '2/5', '5/6', ['1/2 = 3/6 et 1/3 = 2/6', '3/6 + 2/6', '= 5/6']),
 ]
 
 def s_hook(c, t):
@@ -68,9 +68,17 @@ def piege_scene(k):
             paste(c, card(900, 170, GREEN, r=40), W / 2, yb, 0.6 + 0.4 * ease_back(pb), ease_out(pb))
             paste(c, text_img(bon, 96, WHITE, 'Display'), W / 2 - 60, yb, 0.6 + 0.4 * ease_back(pb), ease_out(pb))
             paste(c, CHECK, W / 2 + 330, yb, 0.6 + 0.4 * ease_back(pb), ease_out(pb))
+        # explication, une étape après l'autre
+        pe = prog(t, 3.7, 0.4)
+        if pe > 0:
+            paste(c, card(900, 330, (255, 255, 255, 28), CYAN, 4, r=40), W / 2, y + 535, 1, ease_out(pe))
+            paste(c, pill('Pourquoi ?', 40, INK, CYAN, padx=26, pady=8), W / 2, y + 370, 1, ease_out(pe))
         for i, ln in enumerate(regle):
-            pop(c, text_img(ln, 52, YEL if i == len(regle) - 1 else WHITE, 'Bold'), W / 2, y + 360 + i * 76, t, 3.8 + 0.3 * i)
-        paste(c, text_img(f'{k + 1} / 5', 44, CYAN, 'Bold'), W / 2, 1780)
+            last = i == len(regle) - 1
+            sz = 66 if last else 60
+            while text_img(ln, sz, WHITE, 'Bold').width > 840: sz -= 2
+            pop(c, text_img(ln, sz, YEL if last else WHITE, 'Bold'), W / 2, y + 462 + i * 88, t, 4.0 + 0.9 * i)
+        paste(c, text_img(f'{k + 1} / 5', 44, CYAN, 'Bold'), W / 2, 1835)
     return s
 
 def s_cta(c, t):
@@ -82,11 +90,11 @@ def s_cta(c, t):
     pop(c, pill('profmathia.be', 100, INK, YEL, padx=56, pady=26), W / 2, 1350, t, 1.3)
     pop(c, text_img('Quel piège t’a eu ? Dis-le en commentaire', 42, CYAN, 'SemiBold'), W / 2, 1510, t, 2.0)
 
-SCENES = [('p01_hook', s_hook, 3.8)] + [(f'p0{k + 2}_piege{k + 1}', piege_scene(k), 6.4) for k in range(5)] + [('p07_cta', s_cta, 5.0)]
+SCENES = [('p01_hook', s_hook, 3.8)] + [(f'p0{k + 2}_piege{k + 1}', piege_scene(k), 7.8) for k in range(5)] + [('p07_cta', s_cta, 5.0)]
 CUES = {'p01_hook': [(0.1, 'pop'), (0.35, 'pop'), (0.6, 'pop'), (1.4, 'pop'), (2.0, 'pop')],
         'p07_cta': [(0.4, 'pop'), (0.8, 'pop'), (1.3, 'win'), (2.0, 'pop')]}
 for k in range(5):
-    CUES[f'p0{k + 2}_piege{k + 1}'] = [(0.0, 'pop'), (0.45, 'whoosh'), (1.6, 'pop'), (2.2, 'buzz'), (3.0, 'win'), (3.8, 'tick')]
+    CUES[f'p0{k + 2}_piege{k + 1}'] = [(0.0, 'pop'), (0.45, 'whoosh'), (1.6, 'pop'), (2.2, 'buzz'), (3.0, 'win'), (4.0, 'tick'), (4.9, 'tick'), (5.8, 'tick')]
 R.SCENES, R.CUES = SCENES, CUES
 
 if __name__ == '__main__':
