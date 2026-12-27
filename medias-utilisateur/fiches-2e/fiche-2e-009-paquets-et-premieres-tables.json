@@ -1,10 +1,11 @@
 {
- "type": "image",
- "langue": "fr",
- "page": "https://profmathia.be/2e-primaire.html",
- "sujet": "Fiche 2e primaire n°9 : Paquets et premières tables",
- "reseaux": [
-  "pinterest",
-  "facebook"
- ]
+  "type": "image",
+  "langue": "fr",
+  "page": "https://profmathia.be/2e-primaire.html",
+  "sujet": "Fiche 2e primaire n°9 : Paquets et premières tables",
+  "reseaux": [
+    "pinterest",
+    "facebook"
+  ],
+  "a_verifier": "Faute : « 1 groupes de 10 » (exercice 3a) — à corriger en « 1 groupe de 10 » (vu le 27/12/2026)"
 }
